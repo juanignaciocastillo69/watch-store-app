@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Château | Tienda de Relojes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <div class="brand">Château</div>
+      <div class="topbar__tag"> </div>
+    </nav>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">Swiss and French boutique</p>
+      <h1>Descrubre la colección vintage</h1>
+      <p class="hero__text">
+        Explorá los modelos destacados de nuestra coleccion.
+      </p>
+      <a href="#catalogo" class="hero__cta">Ver catálogo</a>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="catalogo-panel" id="catalogo">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Catálogo</p>
+          <h2>Relojes disponibles</h2>
+          <p class="section-subtext">Seleccioná tu modelo preferido y agregalo al carrito.</p>
+        </div>
+      </div>
+
+      <div id="listaProductos"></div>
+    </section>
+
+    <aside class="cart-panel">
+      <div class="section-head cart-head">
+        <div>
+          <p class="section-kicker">Resumen</p>
+          <h2>Tu carrito</h2>
+          <p class="section-subtext">Revisá tu selección antes de finalizar.</p>
+        </div>
+      </div>
+
+      <div id="listaCarrito">Todavía no agregaste nada.</div>
+
+      <div class="cart-summary">
+        <span>Total estimado</span>
+        <span id="total">USD 0</span>
+      </div>
+
+      <div class="cart-actions">
+        <button id="btnVaciar" type="button">Vaciar carrito</button>
+        <button id="btnFinalizar" type="button">Finalizar compra</button>
+      </div>
+
+      <p id="msg"></p>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>Château | Tienda de Relojes | Since 1998 <p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="main.js"></script>
+</body>
+</html>
